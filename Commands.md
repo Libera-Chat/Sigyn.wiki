@@ -1,8 +1,8 @@
 # Patterns
 
-Sigyn has two types of patterns, permanent and temporary. Permanent patterns are patterns that are added manually and stored in the database. They can be set to act more or less leniently, and can be edited after they are created. However, they are global, there is no way to customize the settings on a per-channel basis
+Sigyn has two types of patterns, permanent and temporary. Permanent patterns are added manually and stored in the database. They can be set to act more or less leniently, and can be edited after they are created. However, they are global, there is no way to customize the settings on a per-channel basis.
 
-Temporary patterns are normally added automatically by Sigyn when she detects abuse in a channel, however, temporary patterns can be added manually as well. There are no per-pattern settings for temporary patterns, but they can be set for a single channel or globally.
+Temporary patterns are normally added automatically by Sigyn when she detects abuse in a channel, however, they can be added manually as well. There are no per-pattern settings, but they can be set for a single channel or globally.
 
 ## addpattern
 `addpattern limit life pattern`
@@ -17,17 +17,17 @@ Same as `addpattern`, but `/pattern/` is evaluated as a regex rather than a stri
 ## lspattern
 `lspattern [--deep] id|pattern`
 
-Searches for pattern details by either id or pattern string, and returns information on it. By default, it only searches active patterns, `--deep` searches inactive patterns as well
+Searches for pattern details by either id or pattern string, and returns information on any matches. By default, it only searches active patterns, `--deep` searches inactive patterns as well
 
 ## editpattern
 `editpattern id limit life [comment]`
 
-Changes the limit and/or life of a pattern. Currently both limit and life are required, even if you're only changing one of them. Also you can add an optional comment that will be returned by `lspattern`
+Changes the limit and/or life of a pattern. Currently both `limit` and `life` are required, even if you're only changing one of them. Also you can add an optional comment that will be returned by `lspattern`
 
 ## checkpattern
 `checkpattern text`
 
-Checks text against all the active patterns and returns any matches
+Checks `text` against all the active patterns and returns any matches
 
 ## lstmp
 `lstmp #channel`
