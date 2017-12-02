@@ -2,6 +2,7 @@
 
 * [Setup](https://github.com/freenode/Sigyn/wiki/Setup)
 * [Commands](https://github.com/freenode/Sigyn/wiki/Commands)
+* [Configuration(WIP)](https://github.com/freenode/Sigyn/wiki/Configuration)
 
 ## Overview
 
