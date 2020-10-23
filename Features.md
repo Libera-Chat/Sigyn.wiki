@@ -9,3 +9,7 @@
 * netsplit / lags detection
 * checking email change(freeze)/registration(fdrop) against various blacklisted mx
 * checking suspicious account activity (ban evasion with group/set accountname/ungroup)
+* unicode spam detection on channels
+* amsg spam
+* join, link spam detection 
+
