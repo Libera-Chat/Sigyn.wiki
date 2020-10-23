@@ -12,4 +12,8 @@
 * unicode spam detection on channels
 * amsg spam
 * join, link spam detection 
+* mass repeat detection ( similar messages sent by various clients )
+* repeat detection ( patterns detection inside a single message )
+* flood detection
+* uppercase detection ( percent based )
 
