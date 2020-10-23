@@ -1,1 +1,11 @@
-* TODO for myself.
+* Checking permanent string or regexp patterns on channels
+* Computing temporary patterns by itself 
+* Per channel or shared computed temporary patterns
+* Dronebl edition
+* Relaxed warnings on users presents in channel long enough
+* Decrease thresolds based on bots wave activity
+* Ban ip ranges on kline activity
+* kline $account for $period 
+* netsplit / lags detection
+* checking email change(freeze)/registration(fdrop) against various blacklisted mx
+* checking suspicious account activity (ban evasion with group/set accountname/ungroup)
