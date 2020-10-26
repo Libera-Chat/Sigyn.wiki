@@ -16,4 +16,5 @@
 * repeat detection ( patterns detection inside a single message )
 * flood detection
 * uppercase detection ( percent based )
-
+# TODO
+* catch clients that accumulate a few hundred connect/Excess Flood snotes 
