@@ -19,3 +19,4 @@
 # TODO
 * catch clients that accumulate a few hundred connect/Excess Flood snotes 
 * Account/Service based auth (Nick auth plugin)
+* Link lookups
